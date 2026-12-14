@@ -4,6 +4,31 @@ This repository implements a publication-grade **leakage-aware XAI audit protoco
 
 > **Research use only.** Nothing here authorizes hiring, firing, promotion, compensation, discipline, ranking, screening, or another individual employment decision. The evidence does not establish causality, legal compliance, fairness, human usefulness, or deployment readiness.
 
+## Submission history and related repositories
+
+*This section was added on 14 December 2026. Adding it changed no file other than this README.*
+
+A manuscript on stages 1–5 of the ordinal model selection study, *Which metric should choose the model? Selection criteria, class weighting and endpoint recall in tabular ordinal classification*, was submitted to *Computational Statistics* on 30 November 2026 and rejected on 3 December 2026. It is not under consideration at any journal. The submitted version is tag `compstat-v2` of XAI-thesis-work-1; tag `compstat-v1` (25 November 2026) marks a version prepared for that submission that was revised further and not uploaded.
+
+The study was then extended with certified selection rules for the endpoint categories and a confirmatory stage on nine further data sources. A manuscript on the extended study, which uses the results of stages 1–5 without change, has since been submitted to a journal. These two manuscripts, the earlier manuscript submitted to *Computational Statistics* (rejected on 3 December 2026) and the manuscript on the extended study, are the only manuscripts based on these repositories that have been submitted to a journal.
+
+| Repository | Content | Version | Earlier manuscript (*Computational Statistics*) | Manuscript on the extended study |
+|---|---|---|---|---|
+| [XAI-thesis-work-1](https://github.com/baturyusuf/XAI-thesis-work-1) | Stages 1–5: code, protocols, freeze records and aggregate results; sources of the earlier manuscript | commit `8fd8fe5` (tag `compstat-v2`); stage-5 protocol in commit `66e426e` | yes | yes (stages 1–5) |
+| [employee-performance-with-XAI](https://github.com/baturyusuf/employee-performance-with-XAI) | Source of five reused files: proportional-odds estimator, shared preprocessor and RPS function | commit `c7f7729` | yes | yes |
+| [ordinal-model-selection](https://github.com/baturyusuf/ordinal-model-selection) | Certified selection rules, comparisons, simulations and the analysis of the confirmatory stage | commit `0ffef5b` (10 December 2026) | no | yes |
+| [ordinal-selection-confirmatory-test](https://github.com/baturyusuf/ordinal-selection-confirmatory-test) | Registration, published before any model was fitted, and results of the confirmatory stage | tag `prereg-v1` (commit `b151ee6`, 7 December 2026) | no | yes |
+
+### Journal names and revision plans in this repository
+
+Some folders and branches of this repository name journals or describe review rounds and revisions. They are preparation drafts and plans, not records of submissions, journal reviews or editorial decisions:
+
+- `manuscript/mdpi_information/` (on every branch): a draft manuscript package for *Information* (MDPI), a journal that was considered and then dropped; nothing was submitted;
+- `reports/submission_eswa/` (branches `codex/eswa-submission-preparation` and `codex/ocea-methodology`): a submission package prepared for *Expert Systems with Applications*, which was not submitted;
+- `reports/research_log/major_revision_v3/`, `reports/research_log/major_revision_round2/`, `reports/submission_ready/`, the branch `revision/round2-major-v4` and the folders `reports/major_revision_*_runs/` on `chore/zed-agent-architecture-v1`: revisions made in response to internal, AI-assisted reviews, not to journal reviews.
+
+No manuscript on the employee-performance study in this repository has been submitted to any journal. The repository is used in submitted work only through the five source files at commit `c7f7729` that the ordinal model selection study reuses (see the table above). That commit is on the branches `codex/eswa-submission-preparation` and `codex/ocea-methodology`; their names are planning names.
+
 ## Canonical v2 evidence
 
 The canonical technical evidence package is complete and validated on `finalization/leakage-aware-v2`.
